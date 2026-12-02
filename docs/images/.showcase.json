@@ -1,0 +1,82 @@
+{
+ "outputs": {
+  "README.md": {
+   "bytes": 6703,
+   "fingerprint": "c061ca84cec8632e2354467609c0c683d8f2425cc718afed730031f8be3b612b",
+   "repository_id": 943418033,
+   "sha256": "584dcdd57232737e0c8ce52020fc42956ba4e360fb0ff576072dd834c44113c0",
+   "staged_description": {
+    "live_description_sha256": "fc7b1eeaf5e102bfa78e6150907519b9042f398e19a83013f8b9a47a1276f86f",
+    "sha256": "32bd4722b708c5e7a65c0e619f797d3bb1961b07bf4b18f527d5084b0ab4111b",
+    "text": "Run a research workspace for studying agent behavior with local tools."
+   },
+   "tagline_sha256": "1ed043db542bfac197bc567afd3c66eff7f7d857973b11565ed0f10af5259623"
+  },
+  "banner.png": {
+   "bytes": 61494,
+   "chips": [
+    {
+     "box": [
+      520,
+      237.9,
+      131.0,
+      38
+     ],
+     "kind": "key",
+     "source": "type",
+     "text": "API service"
+    },
+    {
+     "box": [
+      663.0,
+      237.9,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      771.1,
+      237.9,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "1cc079e576d8fc94616fe60232fb84d136be444eff79ab4359c07d1569b48e68",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 943418033,
+   "scale": 1,
+   "sha256": "fa13af785897bd21feeb190fb10d6503d8a54d18003df8c76816489e1447cd83",
+   "staged_description": {
+    "live_description_sha256": "fc7b1eeaf5e102bfa78e6150907519b9042f398e19a83013f8b9a47a1276f86f",
+    "sha256": "32bd4722b708c5e7a65c0e619f797d3bb1961b07bf4b18f527d5084b0ab4111b",
+    "text": "Run a research workspace for studying agent behavior with local tools."
+   }
+  },
+  "card.svg": {
+   "bytes": 22693,
+   "fingerprint": "1cc079e576d8fc94616fe60232fb84d136be444eff79ab4359c07d1569b48e68",
+   "repository_id": 943418033,
+   "sha256": "9c087d860f0d653233fa25d81058758c503bc4566e9c58701c2c5cf9eb0348ca",
+   "staged_description": {
+    "live_description_sha256": "fc7b1eeaf5e102bfa78e6150907519b9042f398e19a83013f8b9a47a1276f86f",
+    "sha256": "32bd4722b708c5e7a65c0e619f797d3bb1961b07bf4b18f527d5084b0ab4111b",
+    "text": "Run a research workspace for studying agent behavior with local tools."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
